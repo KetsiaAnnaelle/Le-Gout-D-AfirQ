@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, ChefHat } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 interface HeaderProps {
   activeSection: string;
@@ -44,11 +44,11 @@ const Header = ({ activeSection, setActiveSection }: HeaderProps) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-2 cursor-pointer" onClick={() => scrollToSection('accueil')}>
-            <ChefHat className={`h-8 w-8 ${isScrolled ? 'text-orange-600' : 'text-white'}`} />
-            <span className={`text-2xl font-bold ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
+            {/* <ChefHat className={`h-8 w-8 ${isScrolled ? 'text-orange-600' : 'text-white'}`} /> */}
+              <img src="logo-gout-afriq.svg" className='h-15 w-15' alt="logo" />
+            {/* <span className={`text-2xl font-bold ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
               Le Goût D'AfriQ
-              {/* <img src="../assets/logo le Gout D'AfriQ.jpg" alt="" srcset="" /> */}
-            </span>
+            </span> */}
           </div>
 
           <nav className="hidden md:flex space-x-8">
@@ -56,7 +56,7 @@ const Header = ({ activeSection, setActiveSection }: HeaderProps) => {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className={`text-sm font-medium transition-colors ${
+                className={`text-md font-medium transition-colors ${
                   isScrolled
                     ? 'text-gray-700 hover:text-orange-600'
                     : 'text-white hover:text-orange-300'
