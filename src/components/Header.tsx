@@ -47,6 +47,7 @@ const Header = ({ activeSection, setActiveSection }: HeaderProps) => {
             <ChefHat className={`h-8 w-8 ${isScrolled ? 'text-orange-600' : 'text-white'}`} />
             <span className={`text-2xl font-bold ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
               Le Goût D'AfriQ
+              {/* <img src="../assets/logo le Gout D'AfriQ.jpg" alt="" srcset="" /> */}
             </span>
           </div>
 
